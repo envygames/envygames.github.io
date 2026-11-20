@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ENVY Games</title>
-<meta name="description" content="ENVY Games is an independent game studio. Our first game, Voxel Voyage, is a music runner for Android.">
+<meta name="description" content="ENVY Games is an independent game studio. Our first game, Voxel Voyage, is a casual endless runner for Android.">
 <link rel="icon" href="voxel-voyage/icon.png">
 <link rel="canonical" href="https://envygames.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ENVY Games">
-<meta property="og:title" content="Voxel Voyage: Endless Runner, free on Google Play">
+<meta property="og:title" content="Voxel Voyage: Endless Runner, free to play on Google Play">
 <meta property="og:description" content="Casual endless runner: swipe your cube through ten glowing worlds, even offline.">
 <meta property="og:url" content="https://envygames.github.io/">
 <meta property="og:image" content="https://envygames.github.io/voxel-voyage/feature.png">
@@ -20,8 +20,8 @@
 {"@context":"https://schema.org","@type":"VideoGame","name":"Voxel Voyage: Endless Runner","url":"https://play.google.com/store/apps/details?id=com.neildsouza.voxelvoyage","image":"https://envygames.github.io/voxel-voyage/icon.png","description":"Casual endless runner: swipe your cube through ten glowing worlds, even offline.","genre":["Arcade","Endless runner"],"gamePlatform":"Android","operatingSystem":"Android","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"ENVY Games","url":"https://envygames.github.io/"}}
 </script>
 <style>
-  :root { --ink: #2b2433; --soft: #6a6273; --bg: #faf8fc; --card: #ffffff; --rule: #e6e0ec; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #eee9f3; --soft: #b8b0c2; --bg: #17141b; --card: #221e28; --rule: #2e2836; } }
+  :root { --ink: #2b2433; --soft: #6a6273; --bg: #faf8fc; --card: #ffffff; --rule: #e6e0ec; --btn: #2b2433; --btn-ink: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eee9f3; --soft: #b8b0c2; --bg: #17141b; --card: #221e28; --rule: #2e2836; --btn: #eee9f3; --btn-ink: #17141b; } }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 680px; margin: 0 auto; padding: 56px 16px 64px; }
@@ -34,7 +34,11 @@
   .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
   .game h2 { font-size: 22px; margin: 0 0 4px; }
   .game p { margin: 0; color: var(--soft); }
-  .links { margin: 10px 0 0; font-size: 15px; }
+  .get { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; margin: 16px 0 0;
+         padding: 10px 24px; border-radius: 14px; background: var(--btn); color: var(--btn-ink); font-weight: 700;
+         text-decoration: none; }
+  .get:active { transform: scale(0.98); }
+  .links { margin: 12px 0 0; font-size: 15px; }
   a { color: inherit; }
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 15px; }
   @media (max-width: 420px) { .game { flex-direction: column; align-items: flex-start; } h1 { font-size: 34px; } }
@@ -50,8 +54,9 @@
     <img src="voxel-voyage/icon.png" alt="Voxel Voyage icon">
     <div>
       <h2>Voxel Voyage</h2>
-      <p>A music runner for Android: one cube, ten worlds, and a track that moves with the song. Free on Google Play.</p>
-      <p class="links"><a href="https://play.google.com/store/apps/details?id=com.neildsouza.voxelvoyage">Get it on Google Play</a> · <a href="voxel-voyage/privacy.html">Privacy policy</a></p>
+      <p>A casual endless runner for Android: swipe your cube through ten glowing worlds of glass and light, even offline. Free to play on Google Play.</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.neildsouza.voxelvoyage&amp;utm_source=envygames_site&amp;utm_medium=web&amp;utm_campaign=site">Get it on Google Play</a>
+      <p class="links"><a href="voxel-voyage/privacy.html">Privacy policy</a></p>
     </div>
   </section>
 
